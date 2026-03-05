@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 6</title>
+    <style>
+        body {
+            background-color:black;
+            color:antiquewhite;
+            font: normal 18pt Arial;
+        }
+        div#interação {
+            background-color:rgb(238, 218, 41);
+            color:black;
+            width: 400px;
+            height: 400px;
+            line-height: 400px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <h1 id="título">Exercício 6</h1>
+    <div id="interação" onclick="clicar()" onmouseenter="entrar()" onmouseout="sair()">
+        Interaja aqui.
+    
+    </div>
+    <script>
+        var bloco = window.document.querySelector('div#interação')
+        
+        
+        function clicar() {
+            bloco.innerHTML = 'Você clicou!'
+            bloco.style.background = 'green'
+            bloco.style.color = 'bisque'
+            condiçao = false
+        }
+
+
+        function entrar() {
+            bloco.innerHTML = 'Você entrou :) Clique!!'
+        }
+
+
+        function sair() {
+            bloco.innerHTML = 'Você saiu :( Volte!!'
+        }
+        
+        
+        /*
+        var título = window.document.querySelector('h1#título') // Acessando o título h1 e guardando em uma variável
+        título.style.color = 'bisque'
+        título.innerHTML = 'Exercício 6 - Treinando Fundamentos'
+        window.document.write(título.innerText)
+        */
+    </script>
+</body>
+</html>

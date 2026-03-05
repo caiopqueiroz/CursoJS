@@ -1,0 +1,36 @@
+quais serão os meus próximos passos?  
+- continuar estudando 
+- fazer o curso de HTML5 e Css (mais simples que javascript)
+- javascript funcional (arrow functions, call-backs, funções anônimas, IIFE)
+- objetos (POO)
+- modularização de códigos 
+- expressões regulares (RegEx)
+- jSON (estrutura pra guardar dados)
+- AJAX 
+- node.js
+
+o que eu aprendi até agora?
+- fundamentos
+- história
+- cliente e servidor 
+- variáveis e tipos de dados
+- operados aritméticos, lógicos e operacionais
+- condições (if, switch)
+- repetições (while, for)
+- arrays (vetores, variáveis compostas)
+- functions
+- tudo isso no node.js e no navegador usando o DOM
+
+// 
+
+Objetos numa linguagem de programação: 
+
+// let números = [5, 8, 4] // Declaração de um vetor
+Problema: os índices ficam fixos, sempre numéricos, não são personalizáveis
+
+Como declarar um objeto?
+
+// let amigo = {nome:'José', sexo:'M', peso:85.41, engordar(p){}}
+Semelhante aos dicionários no python 
+Objetos podem guardar funções
+  

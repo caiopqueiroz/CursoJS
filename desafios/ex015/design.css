@@ -1,0 +1,42 @@
+body {
+    background: rgb(48, 193, 128);
+    color: white;
+    font: bold 15pt Courier;
+}
+
+header {
+    text-align: center;
+}
+
+section {
+    background: white;
+    color: black;
+    padding: 15px;
+    margin: auto;
+    height: 127px;
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.486);
+    font: bold 10pt Courier;
+
+}
+
+input#anotxt {
+    height: 20px;
+    width: 100px;
+    font: bold 10pt Courier;
+    text-align: right;
+}
+
+input#botão {
+    font: bold 10pt Courier;
+}
+
+div#resultado {
+    text-align: center;
+}
+
+footer {
+    font-style: italic;
+    text-align: center;
+}

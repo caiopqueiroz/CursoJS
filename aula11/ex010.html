@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 10</title>
+</head>
+<body>
+    <h1>Exercício 10 - Sistema de Multas</h1>
+    Velocidade do veículo: <input type="number" name="" id="txtvelocidade"> km/h
+    </br>
+    <input type="button" value="Verificar" onclick="verificarVelocidade()">
+    <div id="resposta">
+
+    </div>
+    <script>
+        function verificarVelocidade() {
+            var txtvelocidade = window.document.querySelector('input#txtvelocidade')
+            var velocidade = Number(txtvelocidade.value)
+            var resposta = window.document.querySelector('div#resposta')
+            resposta.innerHTML = `<p>Sua velocidade atual é de ${velocidade} km/h</p>`
+            if (velocidade > 80) {
+                resposta.innerHTML += '<p>Acima do limite de velocidade. <strong>Você será multado!</strong></p>'
+            }
+            resposta.innerHTML += `<p>Dirija sempre usando o cinto de segurança.</p>`
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 7 - Somando núumeros</title>
+    <style>
+        body {
+            background-color:rgb(107, 24, 24);
+            color:bisque;
+            font: normal 15pt Arial;
+        }
+        input {
+            height: 50px;
+            width: 100px;
+            background-color:bisque;
+            font: bold 17pt Arial;
+            text-align: center;
+        }
+        input#botão {
+            margin-top: 20px;
+            font: bold 17pt Arial;
+            background-color:bisque
+        }
+        div#resultado {
+            margin-top: -111px;
+            margin-left: 265px;
+            text-align: left;
+            font: bold 17pt Arial;
+        }
+    </style>
+</head>
+<body>
+    <h1>== Somando números ==</h1>
+    <input type="number" name="" id="n1txt"> <strong>+ 
+    <input type="number" name="" id="n2txt"> =
+    </br>
+    <input type="button" id="botão" value="SOMAR" onclick="somar()">
+    <div id="resultado">
+        
+    </div>
+    <script>
+        function somar() {
+            var n1txt = window.document.querySelector('input#n1txt')
+            var n2txt = window.document.querySelector('input#n2txt')
+            var n1 = Number(n1txt.value)
+            var n2 = Number(n2txt.value)
+            var soma = n1 + n2
+            var resultado = window.document.querySelector('div#resultado')
+            resultado.innerText = soma
+        }
+         
+    </script>
+</body>
+</html>

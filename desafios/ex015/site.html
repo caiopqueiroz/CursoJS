@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 15 - Verificador de Idade</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <header>
+        <h1>Verificador de Idade</h1>
+    </header>
+    <section id="painel">
+        <div>
+            Ano de nascimento: 
+                <input type="number" name="" id="anotxt" min="0">
+            <p>Sexo: 
+                <input type="radio" name="sexo" id="masculino" checked>
+                <label for="masculino">Masculino</label>
+                <input type="radio" name="sexo" id="feminino">
+                <label for="feminino">Feminino</label>
+            </p>
+            <p>
+                <input type="button" id="botão" value="Verificar" onclick="verificar()">
+            </p>
+        </div>
+        <div id="resultado">
+            <p>Preencha os dados acima para ver o resultado</p>
+        </div>
+    </section>
+    <footer>
+        <p>@caioq8421</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

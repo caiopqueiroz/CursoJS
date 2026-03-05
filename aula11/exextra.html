@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 11</title>
+    <style>
+        input {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exercício 11 - Você é brasileiro?</h1>
+    Em qual país você nasceu? <input type="text" name="" id="respostahtml">
+    <input type="button" value="Verificar" onclick="validar()">
+    <div id="resultado">
+
+    </div>
+    <script>
+        function validar() {
+            var respostahtml = window.document.querySelector('input#respostahtml')
+            var resposta = String(respostahtml.value)
+            var resultado = window.document.querySelector('div#resultado')
+            resposta == 'Brasil' || resposta == 'brasil' ? resultado.innerText = 'Sim, você é brasileiro.' : resultado.innerText = 'Não, você é estrangeiro.'
+            /*
+            if (resposta == 'Brasil' || resposta == 'brasil') {
+                resultado.innerHTML = '<p><strong>Sim</strong>, você é brasileiro.</p>'
+            } else {
+                resultado.innerHTML = '<p><strong>Não</strong>, você é estrangeiro.</p>'
+            }
+            */
+        }
+        
+    </script>
+</body>
+</html>

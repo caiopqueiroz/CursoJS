@@ -1,0 +1,27 @@
+body {
+    text-align: center;
+    background: rgb(73, 73, 192);
+    color: white;
+    font: bold 15pt Courier;
+}
+
+header {
+
+}
+
+section {
+    background: white;
+    color: black;
+    padding: 15px;
+    margin: auto;
+    height: 350px;
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.486);
+    font: bold 18pt Courier;
+
+}
+
+footer {
+    font-style: italic;
+}

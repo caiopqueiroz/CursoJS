@@ -1,0 +1,41 @@
+body {
+    background: rgb(255, 160, 51);
+    font: bold 15pt Courier;
+    color: white;
+    
+}
+
+header {
+    text-align: center;
+}
+
+section {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin: auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.568);
+    width: 500px;
+    color: black;
+}
+
+input#númerotxt {
+    width: 100px;
+    height: 30px;
+    text-align: right;
+    font: bold 15pt Courier;
+}
+
+input#botão {
+    font: bold 15pt Courier;
+    color: rgb(255, 160, 51);
+}
+
+select#tabuada {
+    font: normal 15pt Courier;
+}
+
+footer {
+    font-style: italic;
+    text-align: center;
+}
